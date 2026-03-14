@@ -1,0 +1,31 @@
+{
+  "name": "stella-rush",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext ts",
+    "cap:sync": "npx cap sync",
+    "cap:android": "npx cap run android",
+    "cap:ios": "npx cap run ios"
+  },
+  "dependencies": {
+    "three": "^0.169.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/ios": "^6.0.0",
+    "@capacitor-community/admob": "^6.0.0",
+    "@capacitor/share": "^6.0.0",
+    "@capacitor/push-notifications": "^6.0.0",
+    "@capacitor/haptics": "^6.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "vite-plugin-glsl": "^1.3.0",
+    "@types/three": "^0.169.0",
+    "typescript": "^5.9.0"
+  }
+}
